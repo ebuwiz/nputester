@@ -1,0 +1,287 @@
+<?xml version="1.0" ?>
+<intel_npu_benchmark_report version="1.0" generated_at="2025-08-07T16:32:53.515561" hardware_hash="5fc69e49fb493fd6">
+  <test_metadata>
+    <benchmark_version>1.0</benchmark_version>
+    <test_duration_seconds>60</test_duration_seconds>
+    <total_tests>3</total_tests>
+    <test_date>2025-08-07T16:32:53.515561</test_date>
+    <tester_version>Intel NPU Tester v1.0</tester_version>
+  </test_metadata>
+  <hardware_information>
+    <system>
+      <manufacturer>LENOVO</manufacturer>
+      <model>83D4</model>
+      <is_laptop>true</is_laptop>
+      <os_name>Windows</os_name>
+      <os_version>10.0.26100</os_version>
+      <hostname>DESKTOP-FQPB3LE</hostname>
+      <bios>
+        <version>MECN66WW</version>
+        <manufacturer>LENOVO</manufacturer>
+        <release_date>20240711</release_date>
+      </bios>
+      <motherboard>
+        <manufacturer>LENOVO</manufacturer>
+        <product>LNVNB161216</product>
+        <version> NO DPK</version>
+      </motherboard>
+    </system>
+    <cpu>
+      <name>Intel(R) Core(TM) Ultra 7 155H</name>
+      <manufacturer>GenuineIntel</manufacturer>
+      <architecture>X86_64</architecture>
+      <cores>16</cores>
+      <threads>22</threads>
+      <base_frequency>2.9950 GHz</base_frequency>
+      <max_frequency>2.9950 GHz</max_frequency>
+      <socket>U3E1</socket>
+      <family>6</family>
+      <model>170</model>
+      <stepping>4</stepping>
+      <cache>
+        <l1>Unknown</l1>
+        <l2>65536</l2>
+        <l3>Unknown</l3>
+      </cache>
+    </cpu>
+    <gpu_devices>
+      <gpu index="0">
+        <name>Intel(R) Arc(TM) Graphics</name>
+        <memory>1 GB</memory>
+        <driver_version>32.0.101.6913</driver_version>
+        <driver_date>20250621</driver_date>
+        <resolution>2560x1600</resolution>
+        <refresh_rate>60 Hz</refresh_rate>
+        <status>OK</status>
+      </gpu>
+    </gpu_devices>
+    <npu>
+      <detected>true</detected>
+      <name>Intel(R) AI Boost</name>
+      <driver_version>Unknown</driver_version>
+      <device_id>PCI\VEN_8086&amp;DEV_7D1D&amp;SUBSYS_380917AA&amp;REV_04\3&amp;11583659&amp;0&amp;58</device_id>
+      <status>OK</status>
+    </npu>
+    <memory>
+      <total_gb>31.61</total_gb>
+      <available_gb>12.45</available_gb>
+      <used_gb>19.17</used_gb>
+      <usage_percentage>60.6</usage_percentage>
+      <modules>
+        <module index="0">
+          <capacity_gb>4.0</capacity_gb>
+          <speed_mhz>7467</speed_mhz>
+          <manufacturer>Micron Technology</manufacturer>
+          <part_number>MT62F2G32D4DS-026   </part_number>
+          <memory_type>Unknown</memory_type>
+          <form_factor>Unknown</form_factor>
+          <bank_label>BANK 0</bank_label>
+          <device_locator>Controller0-ChannelA</device_locator>
+        </module>
+        <module index="1">
+          <capacity_gb>4.0</capacity_gb>
+          <speed_mhz>7467</speed_mhz>
+          <manufacturer>Micron Technology</manufacturer>
+          <part_number>MT62F2G32D4DS-026   </part_number>
+          <memory_type>Unknown</memory_type>
+          <form_factor>Unknown</form_factor>
+          <bank_label>BANK 1</bank_label>
+          <device_locator>Controller0-ChannelB</device_locator>
+        </module>
+        <module index="2">
+          <capacity_gb>4.0</capacity_gb>
+          <speed_mhz>7467</speed_mhz>
+          <manufacturer>Micron Technology</manufacturer>
+          <part_number>MT62F2G32D4DS-026   </part_number>
+          <memory_type>Unknown</memory_type>
+          <form_factor>Unknown</form_factor>
+          <bank_label>BANK 2</bank_label>
+          <device_locator>Controller0-ChannelC</device_locator>
+        </module>
+        <module index="3">
+          <capacity_gb>4.0</capacity_gb>
+          <speed_mhz>7467</speed_mhz>
+          <manufacturer>Micron Technology</manufacturer>
+          <part_number>MT62F2G32D4DS-026   </part_number>
+          <memory_type>Unknown</memory_type>
+          <form_factor>Unknown</form_factor>
+          <bank_label>BANK 3</bank_label>
+          <device_locator>Controller0-ChannelD</device_locator>
+        </module>
+        <module index="4">
+          <capacity_gb>4.0</capacity_gb>
+          <speed_mhz>7467</speed_mhz>
+          <manufacturer>Micron Technology</manufacturer>
+          <part_number>MT62F2G32D4DS-026   </part_number>
+          <memory_type>Unknown</memory_type>
+          <form_factor>Unknown</form_factor>
+          <bank_label>BANK 0</bank_label>
+          <device_locator>Controller1-ChannelA</device_locator>
+        </module>
+        <module index="5">
+          <capacity_gb>4.0</capacity_gb>
+          <speed_mhz>7467</speed_mhz>
+          <manufacturer>Micron Technology</manufacturer>
+          <part_number>MT62F2G32D4DS-026   </part_number>
+          <memory_type>Unknown</memory_type>
+          <form_factor>Unknown</form_factor>
+          <bank_label>BANK 1</bank_label>
+          <device_locator>Controller1-ChannelB</device_locator>
+        </module>
+        <module index="6">
+          <capacity_gb>4.0</capacity_gb>
+          <speed_mhz>7467</speed_mhz>
+          <manufacturer>Micron Technology</manufacturer>
+          <part_number>MT62F2G32D4DS-026   </part_number>
+          <memory_type>Unknown</memory_type>
+          <form_factor>Unknown</form_factor>
+          <bank_label>BANK 2</bank_label>
+          <device_locator>Controller1-ChannelC</device_locator>
+        </module>
+        <module index="7">
+          <capacity_gb>4.0</capacity_gb>
+          <speed_mhz>7467</speed_mhz>
+          <manufacturer>Micron Technology</manufacturer>
+          <part_number>MT62F2G32D4DS-026   </part_number>
+          <memory_type>Unknown</memory_type>
+          <form_factor>Unknown</form_factor>
+          <bank_label>BANK 3</bank_label>
+          <device_locator>Controller1-ChannelD</device_locator>
+        </module>
+      </modules>
+    </memory>
+  </hardware_information>
+  <benchmark_results>
+    <device_summary>
+      <device name="CPU">
+        <tests_completed>2</tests_completed>
+        <avg_time_ms>2.250</avg_time_ms>
+        <avg_fps>500.0</avg_fps>
+        <avg_tops>6.000</avg_tops>
+        <max_tops>8.000</max_tops>
+        <avg_compile_time_ms>27.8</avg_compile_time_ms>
+        <best_test>Test CNN Ejemplo</best_test>
+        <worst_test>Test Transformer Ejemplo</worst_test>
+      </device>
+      <device name="GPU">
+        <tests_completed>2</tests_completed>
+        <avg_time_ms>1.000</avg_time_ms>
+        <avg_fps>1041.7</avg_fps>
+        <avg_tops>12.500</avg_tops>
+        <max_tops>15.000</max_tops>
+        <avg_compile_time_ms>102.6</avg_compile_time_ms>
+        <best_test>Test CNN Ejemplo</best_test>
+        <worst_test>Test Transformer Ejemplo</worst_test>
+      </device>
+      <device name="NPU">
+        <tests_completed>1</tests_completed>
+        <avg_time_ms>2.000</avg_time_ms>
+        <avg_fps>500.0</avg_fps>
+        <avg_tops>6.000</avg_tops>
+        <max_tops>6.000</max_tops>
+        <avg_compile_time_ms>150.0</avg_compile_time_ms>
+        <best_test>Test CNN Ejemplo</best_test>
+        <worst_test>Test CNN Ejemplo</worst_test>
+      </device>
+    </device_summary>
+    <detailed_results>
+      <test name="Test CNN Ejemplo" status="completed">
+        <device_result device="CPU">
+          <compile_time_ms>25.5</compile_time_ms>
+          <iterations>1000</iterations>
+          <total_time_ms>60000.0</total_time_ms>
+          <avg_time_ms>1.500</avg_time_ms>
+          <std_time_ms>0.100</std_time_ms>
+          <min_time_ms>1.200</min_time_ms>
+          <max_time_ms>2.000</max_time_ms>
+          <p95_time_ms>1.800</p95_time_ms>
+          <p99_time_ms>1.900</p99_time_ms>
+          <fps>666.7</fps>
+          <tops>8.000</tops>
+          <stability_score>0.950</stability_score>
+        </device_result>
+        <device_result device="GPU">
+          <compile_time_ms>85.2</compile_time_ms>
+          <iterations>2000</iterations>
+          <total_time_ms>60000.0</total_time_ms>
+          <avg_time_ms>0.800</avg_time_ms>
+          <std_time_ms>0.050</std_time_ms>
+          <min_time_ms>0.700</min_time_ms>
+          <max_time_ms>1.100</max_time_ms>
+          <p95_time_ms>0.900</p95_time_ms>
+          <p99_time_ms>1.000</p99_time_ms>
+          <fps>1250.0</fps>
+          <tops>15.000</tops>
+          <stability_score>0.980</stability_score>
+        </device_result>
+        <device_result device="NPU">
+          <compile_time_ms>150.0</compile_time_ms>
+          <iterations>800</iterations>
+          <total_time_ms>60000.0</total_time_ms>
+          <avg_time_ms>2.000</avg_time_ms>
+          <std_time_ms>0.200</std_time_ms>
+          <min_time_ms>1.800</min_time_ms>
+          <max_time_ms>2.500</max_time_ms>
+          <p95_time_ms>2.300</p95_time_ms>
+          <p99_time_ms>2.400</p99_time_ms>
+          <fps>500.0</fps>
+          <tops>6.000</tops>
+          <stability_score>0.920</stability_score>
+        </device_result>
+      </test>
+      <test name="Test Transformer Ejemplo" status="completed">
+        <device_result device="CPU">
+          <compile_time_ms>30.0</compile_time_ms>
+          <iterations>500</iterations>
+          <total_time_ms>60000.0</total_time_ms>
+          <avg_time_ms>3.000</avg_time_ms>
+          <std_time_ms>0.300</std_time_ms>
+          <min_time_ms>2.500</min_time_ms>
+          <max_time_ms>4.000</max_time_ms>
+          <p95_time_ms>3.500</p95_time_ms>
+          <p99_time_ms>3.800</p99_time_ms>
+          <fps>333.3</fps>
+          <tops>4.000</tops>
+          <stability_score>0.880</stability_score>
+        </device_result>
+        <device_result device="GPU">
+          <compile_time_ms>120.0</compile_time_ms>
+          <iterations>1500</iterations>
+          <total_time_ms>60000.0</total_time_ms>
+          <avg_time_ms>1.200</avg_time_ms>
+          <std_time_ms>0.100</std_time_ms>
+          <min_time_ms>1.000</min_time_ms>
+          <max_time_ms>1.500</max_time_ms>
+          <p95_time_ms>1.400</p95_time_ms>
+          <p99_time_ms>1.450</p99_time_ms>
+          <fps>833.3</fps>
+          <tops>10.000</tops>
+          <stability_score>0.960</stability_score>
+        </device_result>
+      </test>
+      <test name="Test Con Error" status="failed">
+        <error>Error de ejemplo: Input shape mismatch</error>
+      </test>
+    </detailed_results>
+    <final_ranking>
+      <rank position="1" device="GPU">
+        <avg_tops>12.500</avg_tops>
+        <max_tops>15.000</max_tops>
+        <avg_fps>1041.7</avg_fps>
+        <tests_completed>2</tests_completed>
+      </rank>
+      <rank position="2" device="CPU">
+        <avg_tops>6.000</avg_tops>
+        <max_tops>8.000</max_tops>
+        <avg_fps>500.0</avg_fps>
+        <tests_completed>2</tests_completed>
+      </rank>
+      <rank position="3" device="NPU">
+        <avg_tops>6.000</avg_tops>
+        <max_tops>6.000</max_tops>
+        <avg_fps>500.0</avg_fps>
+        <tests_completed>1</tests_completed>
+      </rank>
+    </final_ranking>
+  </benchmark_results>
+</intel_npu_benchmark_report>

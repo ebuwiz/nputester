@@ -1,0 +1,4 @@
+/exports
+/models
+/__pycache__
+/npu_env
